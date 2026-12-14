@@ -1,0 +1,6 @@
+{
+  "name": "YouTube Docs - مستندات جامع یوتیوب فارسی",
+  "description": "سیستم عامل و مستندات تخصصی یوتیوبرهای فارسی‌زبان؛ یادگیری، عیب‌یابی کانال (دکتر یوتیوب)، بهینه‌سازی الگوریتم و استراتژی رشد.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
