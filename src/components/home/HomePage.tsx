@@ -4,6 +4,12 @@ import {
   ArrowLeft, Sparkles, CheckSquare, FileText, BarChart3, 
   BookOpen, GitBranch, Milestone
 } from 'lucide-react';
+import {
+  ytThumbnailConcept,
+  creatorStudioSetup,
+  analyticsRetentionVisual,
+  creatorWorkflowConcept,
+} from '../../assets/images';
 
 interface HomePageProps {
   onNavigate: (slug: string) => void;
@@ -174,7 +180,7 @@ export const HomePage: React.FC<HomePageProps> = ({
           >
             <div className="aspect-video w-full overflow-hidden bg-zinc-100 dark:bg-zinc-800 relative">
               <img
-                src="/src/assets/images/yt_thumbnail_concept_1791116686318.jpg"
+                src={ytThumbnailConcept}
                 alt="طراحی تامبنیل RTL"
                 referrerPolicy="no-referrer"
                 className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
@@ -201,7 +207,7 @@ export const HomePage: React.FC<HomePageProps> = ({
           >
             <div className="aspect-video w-full overflow-hidden bg-zinc-100 dark:bg-zinc-800 relative">
               <img
-                src="/src/assets/images/creator_studio_setup_1791116698645.jpg"
+                src={creatorStudioSetup}
                 alt="چیدمان استودیوی خانگی"
                 referrerPolicy="no-referrer"
                 className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
@@ -228,7 +234,7 @@ export const HomePage: React.FC<HomePageProps> = ({
           >
             <div className="aspect-video w-full overflow-hidden bg-zinc-100 dark:bg-zinc-800 relative">
               <img
-                src="/src/assets/images/analytics_retention_visual_1791116711043.jpg"
+                src={analyticsRetentionVisual}
                 alt="معماری تحلیلی استودیو"
                 referrerPolicy="no-referrer"
                 className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
@@ -255,7 +261,7 @@ export const HomePage: React.FC<HomePageProps> = ({
           >
             <div className="aspect-video w-full overflow-hidden bg-zinc-100 dark:bg-zinc-800 relative">
               <img
-                src="/src/assets/images/creator_workflow_concept_1791116720800.jpg"
+                src={creatorWorkflowConcept}
                 alt="استراتژی محتوا و سناریو"
                 referrerPolicy="no-referrer"
                 className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"

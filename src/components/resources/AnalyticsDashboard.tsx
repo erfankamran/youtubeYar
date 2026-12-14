@@ -3,6 +3,7 @@ import {
   BarChart3, Eye, MousePointerClick, Clock, Users, DollarSign,
   TrendingUp, TrendingDown, AlertTriangle, CheckCircle2, HelpCircle
 } from 'lucide-react';
+import { analyticsRetentionVisual } from '../../assets/images';
 
 interface MetricBenchmark {
   label: string;
@@ -257,7 +258,7 @@ export const AnalyticsDashboard: React.FC = () => {
         </div>
         <div className="relative aspect-video max-h-[300px] w-full overflow-hidden bg-zinc-950">
           <img
-            src="/src/assets/images/analytics_retention_visual_1791116711043.jpg"
+            src={analyticsRetentionVisual}
             alt="نمودار بصری تحلیلی یوتیوب"
             referrerPolicy="no-referrer"
             className="w-full h-full object-cover opacity-90"

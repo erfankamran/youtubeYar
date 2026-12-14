@@ -1,4 +1,17 @@
 import { DocArticle } from '../types/docs';
+import {
+  creatorStudioSetup,
+  ytStudioSettingsMockup,
+  ytAudioWaveformMastering,
+  nicheQuadrantLandscape,
+  creatorWorkflowConcept,
+  ytThumbnailConcept,
+  ytPackagingAbSplit,
+  ytCopyrightChecksScreen,
+  analyticsRetentionVisual,
+  ytAlgorithmNeuralGraph,
+  ytRevenueStackVisual,
+} from '../assets/images';
 
 export const ARTICLES_DATABASE: Record<string, DocArticle> = {
   // 1. START: Getting Started
@@ -9,7 +22,7 @@ export const ARTICLES_DATABASE: Record<string, DocArticle> = {
     subtitle: 'چارچوب آغاز فعالیت به عنوان یک تولیدکننده محتوای حرفه‌ای',
     description: 'چگونه از تماشاگر به تولیدکننده سیستماتیک تبدیل شویم؛ بدون گمراهی در تجهیزات گران‌قیمت یا باورهای غلط.',
     heroImage: {
-      url: '/src/assets/images/creator_studio_setup_1791116698645.jpg',
+      url: creatorStudioSetup,
       alt: 'چینش استاندارد استودیوی خانگی یوتیوب',
       caption: 'نمونه چیدمان استاندارد استودیوی خانگی کم‌هزینه: نور طبیعی، گوشی هوشمند روی پایه و میکروفون متمرکز',
     },
@@ -161,7 +174,7 @@ export const ARTICLES_DATABASE: Record<string, DocArticle> = {
     subtitle: 'چک‌لیست راه‌اندازی فنی، امنیت و انتخاب کشور برای درآمدزایی',
     description: 'آموزش گام‌به‌گام ساخت کانال برند، فعال‌سازی تایید دو مرحله‌ای و تعیین ساختار کانال برای تسهیل مانیتایز آینده.',
     heroImage: {
-      url: '/src/assets/images/yt_studio_settings_mockup_1791121695159.jpg',
+      url: ytStudioSettingsMockup,
       alt: 'اسکرین‌شات تنظیمات پیشرفته کانال در یوتیوب استودیو',
       caption: 'پیکربندی تنظیمات استودیو: تعیین کشور اقامت واجد شرایط مانیتایز و فعال‌سازی Feature Eligibility با تایید شماره',
     },
@@ -220,7 +233,7 @@ export const ARTICLES_DATABASE: Record<string, DocArticle> = {
     subtitle: 'چارچوب گام‌به‌گام برای شکستن سد کمال‌گرایی و ورود به میدان',
     description: 'چگونه اولین ویدیوی خود را ظرف یک هفته از ایده تا آپلود نهایی برسانید، بدون اینکه تسلیم وسواس کیفیت شوید.',
     heroImage: {
-      url: '/src/assets/images/yt_audio_waveform_mastering_1791121717976.jpg',
+      url: ytAudioWaveformMastering,
       alt: 'مهندسی صدا و استاندارد بلندی در اولین ویدیو',
       caption: 'اولویت اول در ویدیوی اول: کیفیت صدای شفاف و تراز شده با استاندارد -14 LUFS؛ مهم‌تر از هر دوربین گران‌قیمت',
     },
@@ -269,7 +282,7 @@ export const ARTICLES_DATABASE: Record<string, DocArticle> = {
     subtitle: 'محاسبه تقاضا، تخصص و پتانسیل درآمدزایی در بازار هدف',
     description: 'چگونه حوزه‌ای انتخاب کنید که پس از ۱۰ ویدیو به بن‌بست محتوایی، فرسودگی یا نبود اسپانسر برخورد نکنید.',
     heroImage: {
-      url: '/src/assets/images/niche_quadrant_landscape_1791117981955.jpg',
+      url: nicheQuadrantLandscape,
       alt: 'ماتریس چشم‌انداز و تقاطع نیچ‌های یوتیوب',
       caption: 'ارزیابی نیچ: تحلیل دو فاکتور حیاتی تقاضای مخاطب در برابر شدت رقابت برای انتخاب حوزه‌ای پایدار و پول‌ساز',
     },
@@ -423,7 +436,7 @@ export const ARTICLES_DATABASE: Record<string, DocArticle> = {
     subtitle: 'توازن میان محتوای جستجومحور (Search) و توصیه‌محور (Browse/Suggested)',
     description: 'چگونه یک پرتفوی محتوایی متوازن بسازید تا هم مخاطب جدید جذب کنید و هم پایگاه مخاطب وفادار شکل دهید.',
     heroImage: {
-      url: '/src/assets/images/creator_workflow_concept_1791116720800.jpg',
+      url: creatorWorkflowConcept,
       alt: 'میز کار استراتژی و سناریونویسی محتوا',
       caption: 'گردش کار سیستماتیک خلق محتوا: از ایده و پژوهش تا سناریونویسی محاوره‌ای و ساختاردهی ویدیو',
     },
@@ -634,7 +647,7 @@ export const ARTICLES_DATABASE: Record<string, DocArticle> = {
     subtitle: 'روان‌شناسی رنگ، کنتراست، تایپوگرافی فارسی و تست مقیاس موبایل',
     description: 'چگونه تامبنیل‌هایی بسازیم که در ابعاد کوچک گوشی‌های همراه چشم را قفل کنند و پیام را در کمتر از نیم ثانیه منتقل سازند.',
     heroImage: {
-      url: '/src/assets/images/yt_thumbnail_concept_1791116686318.jpg',
+      url: ytThumbnailConcept,
       alt: 'نمونه طراحی تامبنیل با کنتراست بالا و نگاه متمرکز',
       caption: 'نمونه تامبنیل بهینه: سوژه با چهره پرانرژی، کنتراست نور استودیویی و چیدمان بدون مزاحمت برای برچسب زمان یوتیوب',
     },
@@ -677,7 +690,7 @@ export const ARTICLES_DATABASE: Record<string, DocArticle> = {
     subtitle: 'فرمول‌های روان‌شناختی نوشتن تیترهای پرکلیک و وفادار به محتوا',
     description: 'کلیک‌بیت بد دروغ می‌گوید؛ کلیک‌بیت خوب کنجکاوی مشروع ایجاد می‌کند و دقیقاً به قول خود وفا می‌کند.',
     heroImage: {
-      url: '/src/assets/images/yt_packaging_ab_split_1791121729051.jpg',
+      url: ytPackagingAbSplit,
       alt: 'مقایسه عنوان و تامبنیل در تست A/B',
       caption: 'هم‌افزایی عنوان و تصویر: ایجاد شکاف کنجکاوی و مکمل بودن پیام به جای تکرار کلمات عنوان روی تامبنیل',
     },
@@ -746,7 +759,7 @@ export const ARTICLES_DATABASE: Record<string, DocArticle> = {
     subtitle: 'چک‌لیست آپلود، تنظیمات فنی و مراحل قبل از عمومی کردن ویدیو',
     description: 'پروتکل آپلود انلیستد، بررسی پردازش کیفیت بالا (HD/4K)، کپی‌رایت چکینگ خودکار و چک‌لیست نهایی.',
     heroImage: {
-      url: '/src/assets/images/yt_copyright_checks_screen_1791121706824.jpg',
+      url: ytCopyrightChecksScreen,
       alt: 'اسکرین‌شات مرحله Checks و تایید کپی‌رایت در یوتیوب استودیو',
       caption: 'مرحله حیاتی Checks: اطمینان از تایید کپی‌رایت موزیک و تایید سازگاری مانیتایز تبلیغات قبل از انتشار عمومی',
     },
@@ -831,7 +844,7 @@ export const ARTICLES_DATABASE: Record<string, DocArticle> = {
     subtitle: '۴ ستون تحلیلی: Reach, Appeal, Retention و Conversion',
     description: 'نحوه خواندن داشبورد آنالیتیکس مانند یک مهندس داده؛ تمایز میان متریک‌های فریبنده و متریک‌های حیاتی رشد.',
     heroImage: {
-      url: '/src/assets/images/analytics_retention_visual_1791116711043.jpg',
+      url: analyticsRetentionVisual,
       alt: 'رابط بصری تحلیل نمودار و داده‌های آنالیتیکس استودیو',
       caption: 'معماری تحلیلی YouTube Studio: رهگیری داده‌محور متریک‌های رسش، نگه‌داشت و درآمدزایی در دارک‌مود',
     },
@@ -975,7 +988,7 @@ export const ARTICLES_DATABASE: Record<string, DocArticle> = {
     subtitle: 'چگونه سیستم یادگیری ماشین یوتیوب رضایت تماشاگر را رصد می‌کند',
     description: 'نگاهی به مقالات علمی منتشرشده توسط مهندسان گوگل و فهم عمیق شبکه‌های عصبی توصیه‌گر محتوا.',
     heroImage: {
-      url: '/src/assets/images/yt_algorithm_neural_graph_1791117945458.jpg',
+      url: ytAlgorithmNeuralGraph,
       alt: 'تصویرسازی شبکه عصبی توصیه‌گر یوتیوب',
       caption: 'معماری شبکه عصبی هوش مصنوعی یوتیوب: فیلتر میلیون‌ها ویدیو تا رسیدن به رتبه‌بندی دقیق صفحه خانگی بر اساس رضایت کاربر',
     },
@@ -1055,7 +1068,7 @@ export const ARTICLES_DATABASE: Record<string, DocArticle> = {
     subtitle: 'فراتر از درآمد اندک تبلیغات گوگل (Google AdSense)',
     description: 'چرا یوتیوبرهای باهوش هرگز تمام تکیه خود را روی ادسنس نمی‌گذارند و چگونه از روزهای اول درآمدزایی را آغاز کنیم.',
     heroImage: {
-      url: '/src/assets/images/yt_revenue_stack_visual_1791117958988.jpg',
+      url: ytRevenueStackVisual,
       alt: 'تصویر مفهومی سبد درآمد چندلایه یوتیوبرها',
       caption: 'هرم پایداری مالی یوتیوب: فراتر از ادسنس، تنوع‌بخشی به درآمد از طریق قرارداد اسپانسری، محصولات دانلودی و افیلیت',
     },

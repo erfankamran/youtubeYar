@@ -1,5 +1,6 @@
 import React, { useState } from 'react';
 import { Settings, ShieldCheck, CheckCircle2, AlertTriangle, Eye, Sliders, Info, ExternalLink } from 'lucide-react';
+import { ytStudioSettingsMockup, ytCopyrightChecksScreen } from '../../assets/images';
 
 interface SettingTab {
   id: string;
@@ -61,7 +62,7 @@ export const StudioSettingsInspector: React.FC = () => {
         <div className="space-y-4">
           <div className="overflow-hidden rounded-xl border border-zinc-800 bg-zinc-950 relative aspect-16/9 max-h-[320px]">
             <img
-              src="/src/assets/images/yt_studio_settings_mockup_1791121695159.jpg"
+              src={ytStudioSettingsMockup}
               alt="تنظیمات کانال در استودیو"
               referrerPolicy="no-referrer"
               className="w-full h-full object-cover"
@@ -140,7 +141,7 @@ export const StudioSettingsInspector: React.FC = () => {
         <div className="space-y-4">
           <div className="overflow-hidden rounded-xl border border-zinc-800 bg-zinc-950 relative aspect-16/9 max-h-[320px]">
             <img
-              src="/src/assets/images/yt_copyright_checks_screen_1791121706824.jpg"
+              src={ytCopyrightChecksScreen}
               alt="مرحله Checks در استودیو"
               referrerPolicy="no-referrer"
               className="w-full h-full object-cover"

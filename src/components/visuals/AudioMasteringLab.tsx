@@ -1,5 +1,6 @@
 import React, { useState } from 'react';
 import { Mic, Volume2, Sliders, CheckCircle2, AlertTriangle, ShieldCheck } from 'lucide-react';
+import { ytAudioWaveformMastering } from '../../assets/images';
 
 interface PresetOption {
   id: string;
@@ -67,7 +68,7 @@ export const AudioMasteringLab: React.FC = () => {
       {/* Main Waveform Image */}
       <div className="overflow-hidden rounded-xl border border-zinc-800 bg-zinc-950 relative aspect-16/9 max-h-[300px]">
         <img
-          src="/src/assets/images/yt_audio_waveform_mastering_1791121717976.jpg"
+          src={ytAudioWaveformMastering}
           alt="شکل موج صدا و مسترینگ -14 LUFS"
           referrerPolicy="no-referrer"
           className="w-full h-full object-cover"

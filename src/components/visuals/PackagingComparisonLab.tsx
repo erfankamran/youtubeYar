@@ -1,5 +1,6 @@
 import React, { useState } from 'react';
 import { Columns, CheckCircle2, XCircle, MousePointerClick, Sparkles, HelpCircle } from 'lucide-react';
+import { ytPackagingAbSplit } from '../../assets/images';
 
 export const PackagingComparisonLab: React.FC = () => {
   const [selectedSide, setSelectedSide] = useState<'both' | 'weak' | 'winning'>('both');
@@ -29,7 +30,7 @@ export const PackagingComparisonLab: React.FC = () => {
       {/* Main Image Asset */}
       <div className="overflow-hidden rounded-xl border border-zinc-800 bg-zinc-950 relative aspect-16/9 max-h-[340px]">
         <img
-          src="/src/assets/images/yt_packaging_ab_split_1791121729051.jpg"
+          src={ytPackagingAbSplit}
           alt="مقایسه A/B بسته‌بندی تامبنیل"
           referrerPolicy="no-referrer"
           className="w-full h-full object-cover"

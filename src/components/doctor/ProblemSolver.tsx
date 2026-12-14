@@ -3,6 +3,7 @@ import {
   Stethoscope, AlertCircle, ArrowLeft, RotateCcw, 
   Sparkles, CheckCircle2, BookOpen, FlaskConical, Target
 } from 'lucide-react';
+import { ytDoctorDiagnosticHub } from '../../assets/images';
 
 interface ProblemSolverProps {
   onNavigate: (slug: string) => void;
@@ -187,7 +188,7 @@ export const ProblemSolver: React.FC<ProblemSolverProps> = ({ onNavigate }) => {
         <div className="pt-2">
           <div className="overflow-hidden rounded-xl border border-zinc-200 dark:border-zinc-800 bg-zinc-950 shadow-xs relative aspect-21/9 max-h-[220px]">
             <img
-              src="/src/assets/images/yt_doctor_diagnostic_hub_1791117971221.jpg"
+              src={ytDoctorDiagnosticHub}
               alt="کنسول هوشمند عیب‌یابی دکتر یوتیوب"
               referrerPolicy="no-referrer"
               className="w-full h-full object-cover opacity-85"
